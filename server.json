@@ -2,12 +2,12 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.payram/mcp",
   "title": "PayRam",
-  "description": "Install, configure, operate and integrate self-hosted PayRam crypto payment gateways.",
-  "version": "1.2.0",
-  "websiteUrl": "https://mcp.payram.com",
+  "description": "The agent-first, self-hosted, self-custody payment gateway for stablecoins and crypto.",
+  "version": "1.3.0",
+  "websiteUrl": "https://payram.com/mcp",
   "icons": [
     {
-      "src": "https://mcp.payram.com/favicon.png",
+      "src": "https://payram.com/favicon.png",
       "mimeType": "image/png"
     }
   ],
@@ -18,7 +18,7 @@
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://mcp.payram.com/mcp"
+      "url": "https://payram.com/mcp"
     }
   ]
 }
