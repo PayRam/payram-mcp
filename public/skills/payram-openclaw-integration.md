@@ -15,7 +15,7 @@ Add to your OpenClaw (or any MCP-compatible client) configuration:
 {
   "mcpServers": {
     "payram": {
-      "url": "https://mcp.payram.com/mcp"
+      "url": "https://payram.com/mcp"
     }
   }
 }
@@ -95,7 +95,7 @@ See `payram-webhook-integration` for handler code.
 
 ## 4. Testnet walkthrough (Base Sepolia)
 
-The hosted MCP (`mcp.payram.com/mcp`) has no PayRam instance or test network behind it. You run your own testnet node (call `payram_setup_plan` with `network: "testnet"` for the full plan):
+The hosted MCP (`payram.com/mcp`) has no PayRam instance or test network behind it. You run your own testnet node (call `payram_setup_plan` with `network: "testnet"` for the full plan):
 
 1. **Deploy PayRam in agent mode** (the first install needs an interactive terminal, e.g. `ssh -t`; the installer default is mainnet, so pass the flag):
 
@@ -139,7 +139,7 @@ Use `discord.js`. On the `FILLED` webhook, call `GuildMember.roles.add(premiumRo
 
 ### n8n
 
-Use the MCP node → point at `https://mcp.payram.com/mcp` → call tools as actions. Wire the webhook to an HTTP trigger node.
+Use the MCP node → point at `https://payram.com/mcp` → call tools as actions. Wire the webhook to an HTTP trigger node.
 
 ### Agent-to-agent (HTTP 402 pattern on payment links)
 
@@ -180,8 +180,8 @@ The buyer agent receives the 402, pays the `payment_url`, then retries with `x-p
 
 - Verify MCP config path is correct for your client
 - Restart the client (Claude Desktop needs full restart after config changes)
-- Check the MCP server is reachable: `curl https://mcp.payram.com/healthz` → `{ ok: true }`
-- Use `https://mcp.payram.com/mcp` (Streamable HTTP). There is no SSE endpoint, and `/mcp/sse` returns 410. The client handles the protocol.
+- Check the MCP server is reachable: `curl https://payram.com/mcp/server-card` → a JSON server card
+- Use `https://payram.com/mcp` (Streamable HTTP). There is no SSE endpoint, and `/mcp/sse` returns 410. The client handles the protocol.
 
 **Payment is created but the webhook never fires**
 

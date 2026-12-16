@@ -79,9 +79,8 @@ Generic MCP Clients
         
         -   **Name:** `payram`
             
-        -   **URL:** `https://mcp.payram.com/mcp`
+        -   **URL:** `https://payram.com/mcp`
             
-        -   **SSE URL (optional, recommended):** `https://mcp.payram.com/mcp/sse`
             
         -   **Headers:** Leave empty
             
@@ -121,9 +120,8 @@ Generic MCP Clients
         
         -   **Name:** `payram`
             
-        -   **URL:** `https://mcp.payram.com/mcp`
+        -   **URL:** `https://payram.com/mcp`
             
-        -   **SSE URL:** `https://mcp.payram.com/mcp/sse`
             
         
     
@@ -161,12 +159,10 @@ Generic MCP Clients
         
         -   **Name:** `payram`
             
-        -   **URL:** `https://mcp.payram.com/mcp`
+        -   **URL:** `https://payram.com/mcp`
             
-        -   **SSE URL:** `https://mcp.payram.com/mcp/sse`
             
         
-        _(If the client supports Server-Sent Events. Otherwise, leave this field blank.)_
         
     
 4.  **Confirm and Restart the Chat**
@@ -182,9 +178,8 @@ Generic MCP Clients
 
 If your MCP-compatible client allows manual registration of an HTTP MCP endpoint, configure it with the following details:
 
--   **URL:** `https://mcp.payram.com/mcp`
+-   **URL:** `https://payram.com/mcp`
     
--   **SSE URL (optional):** `https://mcp.payram.com/mcp/sse`
     
 -   **Headers:** None
     

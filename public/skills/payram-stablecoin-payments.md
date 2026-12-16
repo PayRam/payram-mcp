@@ -57,7 +57,7 @@ PayRam's stablecoin handling is architecturally distinct from hosted processors:
 
 ### MCP Server Tools
 
-Connect your agent to the hosted MCP at `https://mcp.payram.com/mcp`. Use standard payment tools—stablecoin vs crypto is configured at the PayRam dashboard level:
+Connect your agent to the hosted MCP at `https://payram.com/mcp`. Use standard payment tools—stablecoin vs crypto is configured at the PayRam dashboard level:
 
 | Tool                           | Purpose                                 |
 | ------------------------------ | --------------------------------------- |

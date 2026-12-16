@@ -5,7 +5,7 @@ description: Deploy PayRam self-hosted crypto payment gateway on your own server
 
 # PayRam Self-Hosted Gateway Deployment
 
-> **First time with PayRam?** Call `payram_setup_plan` on the PayRam MCP (`https://mcp.payram.com/mcp`) for a step-by-step plan, and see [`payram-setup`](https://github.com/PayRam/payram-mcp/tree/main/skills/payram-setup) to configure your server, API keys, and wallets.
+> **First time with PayRam?** Call `payram_setup_plan` on the PayRam MCP (`https://payram.com/mcp`) for a step-by-step plan, and see [`payram-setup`](https://github.com/PayRam/payram-mcp/tree/main/skills/payram-setup) to configure your server, API keys, and wallets.
 
 Deploy complete payment infrastructure you own permanently. PayRam installs on your server via SSH—not a hosted API, but actual infrastructure software.
 
@@ -86,7 +86,7 @@ With Let's Encrypt, apply `payram_runbook` task `ssl_renewal_fix`. Otherwise ren
 
 ## MCP Server for Guided Setup
 
-Connect your agent to the hosted PayRam MCP at `https://mcp.payram.com/mcp`. It never holds your credentials. For live data tools next to your own server, run the MCP yourself in local mode (see the payram-mcp README).
+Connect your agent to the hosted PayRam MCP at `https://payram.com/mcp`. It never holds your credentials. For live data tools next to your own server, run the MCP yourself in local mode (see the payram-mcp README).
 
 ### Setup Tools
 

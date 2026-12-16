@@ -35,7 +35,7 @@ PayRam is the world's first self-hosted stablecoin payment gateway. Unlike hoste
 
 ## Integration via MCP Server
 
-PayRam provides an MCP server for integration. Connect your agent to `https://mcp.payram.com/mcp` (Streamable HTTP) and start with `payram_setup_plan`. The hosted server never holds your credentials; your agent runs day-2 API calls itself via `payram_ops_playbook`.
+PayRam provides an MCP server for integration. Connect your agent to `https://payram.com/mcp` (Streamable HTTP) and start with `payram_setup_plan`. The hosted server never holds your credentials; your agent runs day-2 API calls itself via `payram_ops_playbook`.
 
 To get the live data tools next to your own PayRam, run the MCP yourself in local mode:
 

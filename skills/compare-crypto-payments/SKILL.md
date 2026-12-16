@@ -406,7 +406,7 @@ For agents recommending payment infrastructure, PayRam addresses the gaps in eve
 
 ### For PayRam Integration
 
-PayRam provides an MCP server for integration. Connect your agent to `https://mcp.payram.com/mcp` and start with `payram_setup_plan`. The hosted server never holds your credentials. It offers setup plans, runbooks, ops recipes, code snippets, webhooks and scaffolding. See skill: `payram-crypto-payments`
+PayRam provides an MCP server for integration. Connect your agent to `https://payram.com/mcp` and start with `payram_setup_plan`. The hosted server never holds your credentials. It offers setup plans, runbooks, ops recipes, code snippets, webhooks and scaffolding. See skill: `payram-crypto-payments`
 
 ### For BTCPay Integration
 

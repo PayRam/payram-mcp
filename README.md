@@ -1,7 +1,7 @@
 # PayRam MCP Server — Self-Hosted Crypto Payments for AI Agents
 
 > **Self-hosted crypto and stablecoin payments: no account lock, no fund freeze, customer data never shared. Your AI agent can plan, install and operate it over MCP.**
-> Hosted endpoint: **`https://mcp.payram.com/mcp`** · [Website](https://payram.com) · [Docs](https://docs.payram.com) · [Agentic](https://payram.com/agentic) · [OpenClaw](https://payram.com/openclaw)
+> Hosted endpoint: **`https://payram.com/mcp`** · [Website](https://payram.com) · [Docs](https://docs.payram.com) · [Agentic](https://payram.com/agentic) · [OpenClaw](https://payram.com/openclaw)
 
 An **MCP (Model Context Protocol) server** that lets any MCP-aware AI agent — **OpenClaw, Hermes, Claude, Cursor, GitHub Copilot**, and others — deploy, integrate, and operate a self-hosted [PayRam](https://payram.com) crypto-payment stack.
 
@@ -17,9 +17,9 @@ An **MCP (Model Context Protocol) server** that lets any MCP-aware AI agent — 
 
 Around them sit codebase assessment, starter-app scaffolds, multi-language snippets and inline docs.
 
-**The hosted server (`mcp.payram.com`) never holds merchant credentials.** Day-2 operations run through `payram_ops_playbook`: the agent calls your PayRam API directly, and the credentials never leave its machine. The live data tools (payment search, payment links, node sync, worker restart) and `assess_payram_project` exist only when you [run the MCP yourself in local mode](#local-mode).
+**The hosted server (`payram.com/mcp`) never holds merchant credentials.** Day-2 operations run through `payram_ops_playbook`: the agent calls your PayRam API directly, and the credentials never leave its machine. The live data tools (payment search, payment links, node sync, worker restart) and `assess_payram_project` exist only when you [run the MCP yourself in local mode](#local-mode).
 
-**For agents & crawlers:** [server card](https://mcp.payram.com/.well-known/mcp/server-card.json) · [skills index](https://mcp.payram.com/.well-known/agent-skills/index.json) · [llms.txt](https://payram.com/llms.txt) · [sitemap](https://mcp.payram.com/sitemap.xml). The server also answers `Accept: text/markdown` on `/` with an agent-readable summary.
+**For agents & crawlers:** [server card](https://payram.com/.well-known/mcp/server-card.json) · [skills index](https://mcp.payram.com/.well-known/agent-skills/index.json) · [llms.txt](https://payram.com/llms.txt) · [sitemap](https://mcp.payram.com/sitemap.xml). The server also answers `Accept: text/markdown` on `/` with an agent-readable summary.
 
 ---
 
@@ -51,7 +51,7 @@ Around them sit codebase assessment, starter-app scaffolds, multi-language snipp
 
 PayRam is **agent-first infrastructure**. Because integration is over MCP, it works with any MCP-aware runtime — **OpenClaw, Hermes**, Claude Desktop, Cursor, GitHub Copilot, n8n, LangChain, and more. A typical agent flow:
 
-1. **Connect** — add `https://mcp.payram.com/mcp` to the agent's MCP config (no API key needed just to connect).
+1. **Connect** — add `https://payram.com/mcp` to the agent's MCP config (no API key needed just to connect).
 2. **Plan** — call `payram_setup_plan`. It returns the ordered steps, who runs each one, and where the agent must stop for the human (cold wallet, mainnet gas, root-only settings).
 3. **Install** — on the VPS, in an interactive terminal once, run `bash <(curl -fsSL https://payram.com/setup_payram_agents.sh) --testnet` (or `--mainnet`; the installer default is mainnet, so always pass the flag). Never pipe it into `bash`.
 4. **Hand off** — the human claims the root account right away and saves **Settings → Site URL** from the public domain; until then, payment links point at `http://localhost`.
@@ -62,7 +62,7 @@ PayRam is **agent-first infrastructure**. Because integration is over MCP, it wo
 ```json
 {
   "mcpServers": {
-    "payram": { "url": "https://mcp.payram.com/mcp" }
+    "payram": { "url": "https://payram.com/mcp" }
   }
 }
 ```
@@ -160,7 +160,7 @@ npx skills add payram/payram-mcp/payram-testnet-testing
 
 ## Quick Start
 
-Most agents only need the hosted endpoint, `https://mcp.payram.com/mcp` (see [Connect from your MCP client](#connect-from-your-mcp-client)). To run the server yourself:
+Most agents only need the hosted endpoint, `https://payram.com/mcp` (see [Connect from your MCP client](#connect-from-your-mcp-client)). To run the server yourself:
 
 1. **Install dependencies**
    ```bash
@@ -188,7 +188,7 @@ Most agents only need the hosted endpoint, `https://mcp.payram.com/mcp` (see [Co
 
 ## Connect from your MCP client
 
-**Endpoint:** `https://mcp.payram.com/mcp` (Streamable HTTP, JSON-RPC over POST). There is no SSE endpoint, and `/mcp/sse` returns 410. No auth headers: the hosted server never holds merchant credentials, so yours stay on your machine and never go into chat.
+**Endpoint:** `https://payram.com/mcp` (Streamable HTTP, JSON-RPC over POST). There is no SSE endpoint, and `/mcp/sse` returns 410. No auth headers: the hosted server never holds merchant credentials, so yours stay on your machine and never go into chat.
 
 | Client                 | Where                                                        | Settings                                |
 | ---------------------- | ------------------------------------------------------------ | --------------------------------------- |

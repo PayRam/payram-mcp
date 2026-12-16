@@ -22,7 +22,7 @@ you control and you ARE the payment processor.
 
 ## Start here — four MCP tools
 
-Connect `https://mcp.payram.com/mcp` (Streamable HTTP, no auth headers).
+Connect `https://payram.com/mcp` (Streamable HTTP, no auth headers).
 
 | You want to...                                                                                | Call                                                                                 |
 | --------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------ |

@@ -5,8 +5,8 @@
     "title": "PayRam",
     "version": "1.3.0",
     "description": "Install, configure, operate and integrate self-hosted PayRam stablecoin and crypto payment gateways. Merchants run PayRam on their own server: no account to lock, no funds to freeze, customer data never shared, and no deposit keys on the server. Start with payram_setup_plan (install), payram_doctor (check a server), payram_runbook (admin tasks) and payram_ops_playbook (daily operations through the PayRam API). This hosted server never holds merchant credentials.",
-    "icon": "https://mcp.payram.com/favicon.png",
-    "homepage": "https://mcp.payram.com",
+    "icon": "https://payram.com/favicon.png",
+    "homepage": "https://payram.com/mcp",
     "documentation": "https://docs.payram.com",
     "repository": "https://github.com/PayRam/payram-mcp",
     "vendor": {
@@ -16,7 +16,7 @@
   },
   "transport": {
     "type": "streamable-http",
-    "endpoint": "https://mcp.payram.com/mcp",
+    "endpoint": "https://payram.com/mcp",
     "protocolVersions": [
       "2026-07-28",
       "2025-11-25",

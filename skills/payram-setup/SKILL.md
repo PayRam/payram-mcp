@@ -5,7 +5,7 @@ description: Install and configure a self-hosted PayRam payment gateway on your 
 
 # PayRam Setup
 
-> **Start here:** call `payram_setup_plan` on the PayRam MCP (`https://mcp.payram.com/mcp`). It returns a personalised, ordered plan with who runs each step (agent shell, human, or dashboard), the exact command, what success looks like, and the hard stops that need a human. This skill summarises that flow.
+> **Start here:** call `payram_setup_plan` on the PayRam MCP (`https://payram.com/mcp`). It returns a personalised, ordered plan with who runs each step (agent shell, human, or dashboard), the exact command, what success looks like, and the hard stops that need a human. This skill summarises that flow.
 
 PayRam runs on your own server. There is no account to lock, no funds to freeze, customer data is never shared, and nothing is reported or monitored. No deposit keys sit on the server either. All of this holds because you run the gateway and deposits move through on-chain smart contracts to your own cold wallet.
 
