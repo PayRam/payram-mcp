@@ -14,7 +14,7 @@ merchant credentials: ops recipes run with your own credentials.
 ## Start here
 
 - [Agent front door (SKILL.md)](https://mcp.payram.com/SKILL.md): what PayRam is, the four start-here tools, install command, human hand-offs, credentials
-- [MCP endpoint](https://mcp.payram.com/mcp): Streamable HTTP (POST), no auth headers, no SSE; setup plans, server checks, runbooks, ops recipes, codegen
+- [MCP endpoint](https://payram.com/mcp): Streamable HTTP (POST), no auth headers, no SSE; setup plans, server checks, runbooks, ops recipes, codegen
 - [Skills index](https://mcp.payram.com/.well-known/agent-skills/index.json): 19 specialized skills (setup, payments, webhooks, payouts, testing, ...)
 
 ## Setup

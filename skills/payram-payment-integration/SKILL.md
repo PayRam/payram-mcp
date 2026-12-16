@@ -128,7 +128,7 @@ For complete code with error handling, all frameworks, and production patterns:
 
 ## MCP Server
 
-For dynamic code generation, connect the hosted PayRam MCP server at `https://mcp.payram.com/mcp` (it never holds your credentials).
+For dynamic code generation, connect the hosted PayRam MCP server at `https://payram.com/mcp` (it never holds your credentials).
 
 Key tools: `generate_payment_sdk_snippet`, `generate_webhook_handler`, `scaffold_payram_app`, `payram_setup_plan`. `assess_payram_project` and the live data tools are available when you run the MCP locally (`PAYRAM_MCP_MODE=local`).
 

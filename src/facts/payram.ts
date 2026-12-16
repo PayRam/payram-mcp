@@ -17,8 +17,9 @@ export const LINKS = {
     'https://raw.githubusercontent.com/PayRam/payram-scripts/main/updater-configs/upgrade-policy.json',
   scriptsRepo: 'https://github.com/PayRam/payram-scripts',
   community: 'https://t.me/PayRamChat',
+  /** This repo's own host: its health check, skill files and discovery files. Clients connect to `mcp`. */
   site: 'https://mcp.payram.com',
-  mcp: 'https://mcp.payram.com/mcp',
+  mcp: 'https://payram.com/mcp',
 } as const;
 
 /** Headless agent-CLI subcommands that actually exist in setup_payram_agents.sh. */

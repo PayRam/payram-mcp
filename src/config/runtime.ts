@@ -1,7 +1,7 @@
 /**
  * Where this MCP server runs, and the network posture that follows.
  *
- * hosted — the shared public endpoint (mcp.payram.com on Vercel). Never
+ * hosted — the shared public endpoint (payram.com/mcp and mcp.payram.com, on Vercel). Never
  *          holds merchant credentials; outbound fetches are SSRF-guarded.
  * local  — run by a merchant/agent next to their own PayRam. May hold
  *          credentials in env, so it binds to loopback by default.

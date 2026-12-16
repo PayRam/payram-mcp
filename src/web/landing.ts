@@ -7,8 +7,8 @@ export const LANDING_MARKDOWN = `# PayRam MCP Server
 
 > Live MCP (Model Context Protocol) server for self-hosted crypto payment processing. No signup, no KYC/KYB — an agent can stand up a store and accept payments (including card-to-crypto checkout) without registering anywhere. Deposit wallet keys never on server — fund movement enforced on-chain by smart contracts.
 
-- **MCP endpoint:** \`https://mcp.payram.com/mcp\` (Streamable HTTP; protocol 2025-11-25 and 2026-07-28)
-- **Server card:** https://mcp.payram.com/.well-known/mcp/server-card.json
+- **MCP endpoint:** \`https://payram.com/mcp\` (Streamable HTTP; protocol 2025-11-25 and 2026-07-28)
+- **Server card:** https://payram.com/.well-known/mcp/server-card.json
 - **Skills index:** https://mcp.payram.com/.well-known/agent-skills/index.json
 - **Docs:** https://docs.payram.com
 - **Source:** https://github.com/PayRam/payram-mcp
@@ -20,7 +20,7 @@ Add this to your agent's MCP config:
 \`\`\`json
 {
   "mcpServers": {
-    "payram": { "url": "https://mcp.payram.com/mcp" }
+    "payram": { "url": "https://payram.com/mcp" }
   }
 }
 \`\`\`
@@ -82,11 +82,11 @@ export const LANDING_HTML = `<!DOCTYPE html>
   "@type": "WebAPI",
   "name": "PayRam MCP Server",
   "description": "Live MCP (Model Context Protocol) server for self-hosted, no-signup, no-KYC crypto payment processing with card-to-crypto checkout. Supports tools, prompts, resources, and skills.",
-  "url": "https://mcp.payram.com",
+  "url": "https://payram.com/mcp",
   "documentation": "https://github.com/PayRam/payram-mcp",
   "provider": { "@type": "Organization", "name": "PayRam" },
   "additionalProperty": [
-    { "@type": "PropertyValue", "name": "mcp_endpoint", "value": "https://mcp.payram.com/mcp" },
+    { "@type": "PropertyValue", "name": "mcp_endpoint", "value": "https://payram.com/mcp" },
     { "@type": "PropertyValue", "name": "mcp_health", "value": "https://mcp.payram.com/healthz" },
     { "@type": "PropertyValue", "name": "mcp_protocol", "value": "Streamable HTTP" },
     { "@type": "PropertyValue", "name": "skills", "value": "payram-auth, payram-analytics, payram-setup, payram-payment-integration, payram-crypto-payments" }
@@ -1005,7 +1005,7 @@ export const LANDING_HTML = `<!DOCTYPE html>
      MCP JSON-RPC requests. AI agents should connect via the MCP protocol, not scrape this HTML.
 
      MCP Endpoints:
-       POST  https://mcp.payram.com/mcp      — Streamable HTTP (MCP 2025-11-25 and 2026-07-28)
+       POST  https://payram.com/mcp      — Streamable HTTP (MCP 2025-11-25 and 2026-07-28)
        GET   https://mcp.payram.com/healthz   — Health check
        GET   https://mcp.payram.com/.well-known/mcp.json — Discovery metadata
 
@@ -1013,7 +1013,7 @@ export const LANDING_HTML = `<!DOCTYPE html>
      Start with the MCP tools payram_setup_plan (install), payram_doctor (check a server),
      payram_troubleshoot (fix a problem), payram_runbook (admin tasks) and payram_ops_playbook (daily operations).
 
-     To connect: Add {"mcpServers":{"payram":{"url":"https://mcp.payram.com/mcp"}}} to your MCP config.
+     To connect: Add {"mcpServers":{"payram":{"url":"https://payram.com/mcp"}}} to your MCP config.
 -->
 
 <!-- ═══════════════════════════ AGENT-READABLE STRUCTURED DATA ═══════════════════════════ -->
@@ -1051,7 +1051,7 @@ export const LANDING_HTML = `<!DOCTYPE html>
     <p>PayRam is purpose-built for the autonomous economy. It supports both human checkout flows and agent-to-agent payments via headless APIs and the MCP server. Unlike x402 where every HTTP call exposes client identity (IP, headers, wallet signatures linked to server metadata), PayRam enables complete isolation — agents can generate payment addresses, monitor deposits, and sweep funds without leaking identity to any intermediary. The MCP server exposes tools for: creating payments, generating invoices, checking balances, managing payouts, querying analytics, and orchestrating treasury sweeps.</p>
     <h2>HOW TO INTEGRATE</h2>
     <p><strong>Option 1: Automated Agent Setup (Recommended)</strong> — For end-to-end AI agent integration with zero configuration, run: /bin/bash -c "$(curl -fsSL https://payram.com/setup_payram_agents.sh)". It installs PayRam on your server (Ubuntu 22.04+, 2 CPU / 4 GB RAM / 50 GB SSD; the install asks a few questions once in a terminal) and then runs the rest headless: root account, wallet, first payment link, project API key. For a step-by-step plan call the MCP tool payram_setup_plan.</p>
-    <p><strong>Option 2: Manual Setup</strong> — Step 1: Deploy PayRam using: /bin/bash -c "$(curl -fsSL https://payram.com/setup_payram.sh)". Step 2: Add the PayRam MCP server (https://mcp.payram.com/mcp) to your agent. Step 3: Use payram_doctor to check the server, payram_runbook for admin tasks and payram_ops_playbook for daily operations through the PayRam API with your own credentials.</p>
+    <p><strong>Option 2: Manual Setup</strong> — Step 1: Deploy PayRam using: /bin/bash -c "$(curl -fsSL https://payram.com/setup_payram.sh)". Step 2: Add the PayRam MCP server (https://payram.com/mcp) to your agent. Step 3: Use payram_doctor to check the server, payram_runbook for admin tasks and payram_ops_playbook for daily operations through the PayRam API with your own credentials.</p>
     <h2>PAYRAM vs BTCPAY SERVER</h2>
     <p>BTCPay Server was built for Bitcoin-maximalist use cases. PayRam is stablecoin-native (USDT/USDC) with first-class support for EVM chains, Tron, and Solana — the networks where 90%+ of commercial crypto payments actually happen. PayRam also ships with headless checkout, MCP integration, and x402 support out of the box.</p>
     <h2>PAYRAM vs x402 ALONE</h2>
@@ -1121,7 +1121,7 @@ export const LANDING_HTML = `<!DOCTYPE html>
           {<br>
           &nbsp;&nbsp;<span class="str">"mcpServers"</span>: {<br>
           &nbsp;&nbsp;&nbsp;&nbsp;<span class="str">"payram"</span>: {<br>
-          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="str">"url"</span>: <span class="url">"https://mcp.payram.com/mcp"</span><br>
+          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="str">"url"</span>: <span class="url">"https://payram.com/mcp"</span><br>
           &nbsp;&nbsp;&nbsp;&nbsp;}<br>
           &nbsp;&nbsp;}<br>
           }<br><br>
@@ -1534,7 +1534,7 @@ export const LANDING_HTML = `<!DOCTYPE html>
         <div class="step-num">02</div>
         <h3>Register MCP Server</h3>
         <p>Add the PayRam MCP endpoint to your agent's configuration. Works with Claude, ChatGPT, Cursor, VS Code, and any MCP client.</p>
-        <div class="step-code">{ "payram": { "url": "https://mcp.payram.com/mcp" } }</div>
+        <div class="step-code">{ "payram": { "url": "https://payram.com/mcp" } }</div>
       </div>
       <div class="step">
         <div class="step-num">03</div>

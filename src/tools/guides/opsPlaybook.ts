@@ -21,7 +21,7 @@ import {
  * payram_ops_playbook — daily-ops and troubleshooting recipes the agent
  * runs ITSELF against the merchant's PayRam API.
  *
- * Why recipes instead of live tools on the hosted server: mcp.payram.com
+ * Why recipes instead of live tools on the hosted server: payram.com/mcp
  * must never hold a merchant's credentials (the "PayRam cannot see your
  * data" promise), and core has no scoped read-only key yet. So the hosted
  * MCP teaches the exact call, the credential it needs and how to read the

@@ -18,7 +18,7 @@ Set it with `PAYRAM_SETUP_MODE=operator` (or the agent flag `--operator`). Every
 
 ### 1. Install & configure — running on a VPS
 
-- **Plan first:** call `payram_setup_plan` (MCP at `https://mcp.payram.com/mcp`). It returns the ordered steps, who runs each one (agent shell vs human/dashboard) and the hard stops.
+- **Plan first:** call `payram_setup_plan` (MCP at `https://payram.com/mcp`). It returns the ordered steps, who runs each one (agent shell vs human/dashboard) and the hard stops.
 - **Command:** `bash <(curl -fsSL https://payram.com/setup_payram_agents.sh) --testnet` (agent CLI; `--mainnet` for real money). Never `curl … | bash`.
 - Fresh install asks DB/SSL/port **once in a terminal** (a TTY, e.g. `ssh -t`); everything after is headless. The installer default is **mainnet**, so always pass `--testnet` or `--mainnet`.
 - **Human hand-offs right after install:** the root account is claimed immediately (the first signup becomes root), and the human saves **Settings → Site URL** from the public domain (a headless install stores `http://localhost`, so payment links would point there).
@@ -56,7 +56,7 @@ Use `--testnet` on a separate server. See the **payram-testnet-testing** skill f
 
 ## One-glance tool map
 
-The hosted MCP (`mcp.payram.com`) never holds your credentials: it hands you `payram_ops_playbook` recipes that you run with your own credentials. The live data tools in the third column exist only when you run the MCP yourself in local mode (`PAYRAM_MCP_MODE=local`).
+The hosted MCP (`payram.com/mcp`) never holds your credentials: it hands you `payram_ops_playbook` recipes that you run with your own credentials. The live data tools in the third column exist only when you run the MCP yourself in local mode (`PAYRAM_MCP_MODE=local`).
 
 | Need                                                | Hosted MCP                                                                          | Local mode also has                         |
 | --------------------------------------------------- | ----------------------------------------------------------------------------------- | ------------------------------------------- |

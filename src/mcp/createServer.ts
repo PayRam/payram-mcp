@@ -8,7 +8,7 @@ import { LINKS } from '../facts/payram.js';
 
 export const SERVER_NAME = 'payram-helper';
 
-const HOSTED_NOTE = `This is the hosted server (mcp.payram.com). It never holds merchant credentials: for operations on a merchant's PayRam, use payram_ops_playbook and run the calls yourself with credentials that stay on your machine.`;
+const HOSTED_NOTE = `This is the hosted server (payram.com/mcp). It never holds merchant credentials: for operations on a merchant's PayRam, use payram_ops_playbook and run the calls yourself with credentials that stay on your machine.`;
 
 const LOCAL_NOTE = `This is a local instance. Data tools use PAYRAM_* credentials from this server's environment when present.`;
 
@@ -37,8 +37,8 @@ export const createPayramMcpServer = (): McpServer => {
       version: MCP_SERVER_VERSION,
       description:
         'Install, configure, operate and integrate self-hosted PayRam crypto/stablecoin payment gateways.',
-      websiteUrl: LINKS.site,
-      icons: [{ src: `${LINKS.site}/favicon.png`, mimeType: 'image/png' }],
+      websiteUrl: LINKS.mcp,
+      icons: [{ src: 'https://payram.com/favicon.png', mimeType: 'image/png' }],
     },
     {
       instructions: buildInstructions(),
